@@ -1,0 +1,7 @@
+services:
+  erp-manteni-pc:
+    build: .
+    container_name: erp-manteni-pc
+    ports:
+      - "3088:80"
+    restart: unless-stopped

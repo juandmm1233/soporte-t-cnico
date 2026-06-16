@@ -1,0 +1,6 @@
+{
+  "name": "Soporte Técnico de Equipos",
+  "description": "Sistema para llevar el registro del mantenimiento de computadores de empresas y particulares, características del hardware e impresión de órdenes y hojas de vida en formato PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
